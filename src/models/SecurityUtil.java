@@ -1,30 +1,28 @@
 package models;
 
-import java.nio.charset.StandardCharsets;
-import java.security.MessageDigest;
-import java.security.NoSuchAlgorithmException;
+import org.mindrot.jbcrypt.BCrypt;
 
 public class SecurityUtil
 {
+
+    // Hashes a plain-text password with a randomly generated salt using external
+    // jBCrypt library
     public static String hashPassword(String plainText)
     {
-        try
+        if (plainText == null || plainText.isEmpty())
         {
-            MessageDigest digest = MessageDigest.getInstance("SHA-256");
-            byte[] encodedHash = digest.digest(plainText.getBytes(StandardCharsets.UTF_8));
-            StringBuilder hexString = new StringBuilder();
-            for (byte b : encodedHash)
-            {
-                String hex = Integer.toHexString(0xff & b);
-                if (hex.length() == 1)
-                    hexString.append('0');
-                hexString.append(hex);
-            }
-            return hexString.toString();
+            throw new IllegalArgumentException("Password cannot be empty");
         }
-        catch (NoSuchAlgorithmException e)
+        return BCrypt.hashpw(plainText, BCrypt.gensalt(12));
+    }
+
+    // Verifies a plain-text login attempt against a stored BCrypt hash
+    public static boolean verifyPassword(String plainText, String storedHash)
+    {
+        if (plainText == null || storedHash == null || !storedHash.startsWith("$2a$"))
         {
-            throw new RuntimeException("Error hashing password", e);
+            return false;
         }
+        return BCrypt.checkpw(plainText, storedHash);
     }
 }

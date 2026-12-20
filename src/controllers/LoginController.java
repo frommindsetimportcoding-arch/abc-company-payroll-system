@@ -27,8 +27,8 @@ public class LoginController
     {
         if (userId == null || password == null)
             return false;
-        String inputHash = SecurityUtil.hashPassword(password);
-        if (userId.trim().equalsIgnoreCase(ADMIN_ID) && inputHash.equals(ADMIN_PASSWORD_HASH))
+
+        if (userId.trim().equalsIgnoreCase(ADMIN_ID) && SecurityUtil.verifyPassword(password, ADMIN_PASSWORD_HASH))
         {
             SessionManager.getInstance().loginAdmin();
             return true;
@@ -43,8 +43,7 @@ public class LoginController
         Employee found = linearSearchByEmail(email);
         if (found != null && "Active".equalsIgnoreCase(found.getStatus()))
         {
-            String inputHash = SecurityUtil.hashPassword(password);
-            if (inputHash.equals(found.getPasswordHash()))
+            if (SecurityUtil.verifyPassword(password, found.getPasswordHash()))
             {
                 SessionManager.getInstance().loginEmployee(found);
                 return true;

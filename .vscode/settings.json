@@ -1,6 +1,6 @@
 {
   "java.project.referencedLibraries": [
-    "lib\\sqlite-jdbc-3.47.1.0.jar",
+    "lib\\jbcrypt-0.4.jar",
     "c:\\JavaFX\\javafx-sdk-25.0.5.1\\lib\\jfx.incubator.richtext.jar",
     "c:\\JavaFX\\javafx-sdk-25.0.5.1\\lib\\javafx.media.jar",
     "c:\\JavaFX\\javafx-sdk-25.0.5.1\\lib\\javafx.controls.jar",
