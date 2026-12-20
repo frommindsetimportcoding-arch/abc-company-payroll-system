@@ -1,0 +1,23 @@
+================================================================================
+               ABC COMPANY - OFFICIAL PAYROLL BATCH REPORT
+               Run Date: 2026-12-19 | Approved By: HR0001
+================================================================================
+ID       Employee Name      Type          Gross  PreTaxAdj      Taxes    Net Pay
+--------------------------------------------------------------------------------
+EMP0001  Amanda Wilson      Salary   $  1057.69 $   -50.00 $   185.92 $   821.77
+EMP0002  Rebecca Smith      Salary   $  1192.31 $   -10.00 $   218.14 $   964.17
+EMP0003  Robert Johnson     Salary   $  1442.31 $    -5.00 $   265.18 $  1172.12
+EMP0004  Emily Davis        Hourly   $     0.00 $    35.00 $     6.46 $    28.54
+EMP0005  Michael Brown      Hourly   $     0.00 $   -50.00 $     0.00 $     0.00
+EMP0006  John Davis         Salary   $  1634.62 $   -50.00 $   292.36 $  1292.25
+EMP0007  David Martinez     Hourly   $     0.00 $    -5.00 $     0.00 $     0.00
+EMP0008  Sarah Miller       Hourly   $     0.00 $   -10.00 $     0.00 $     0.00
+EMP0009  James Taylor       Hourly   $     0.00 $    80.00 $    14.76 $    65.24
+EMP0010  Jessica Anderson   Salary   $   961.54 $   -50.00 $   168.18 $   743.36
+EMP0011  William Thomas     Hourly   $     0.00 $   -55.00 $     0.00 $     0.00
+--------------------------------------------------------------------------------
+Active Employees Processed: 11
+Total Company Gross Payroll: $6288.46
+Total Company Net Payroll:   $5087.47
+================================================================================
+HR Signature: ___________________________   Date: _______________

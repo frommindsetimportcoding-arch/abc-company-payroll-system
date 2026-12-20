@@ -1,6 +1,8 @@
 # Compiled class file
 *.class
 
+bin/
+
 # Log file
 *.log
 
@@ -12,6 +14,7 @@
 
 # Package Files #
 *.jar
+!lib/*.jar
 *.war
 *.nar
 *.ear
